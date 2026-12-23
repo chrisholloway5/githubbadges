@@ -1,0 +1,9 @@
+{
+  "name": "githubbadges",
+  "version": "0.1.0",
+  "private": true,
+  "description": "See your GitHub achievements, how far the next tier is, and what to do about it.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" }
+}
